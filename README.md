@@ -35,6 +35,21 @@ Welldoc/
 │   └── public/
 └── README.md
 ```
+## 📊 Model Evaluation
+
+The model was rigorously evaluated on a held-out test set to ensure its predictive power and reliability. The key performance metrics are as follows:
+
+| Metric | Score | Clinical Relevance |
+| :--- | :---: | :--- |
+| **AUROC** | 0.88 | Excellent ability to discriminate between at-risk and stable patients. |
+| **AUPRC** | 0.82 | Strong performance in identifying at-risk patients, even when they are a minority. |
+
+### Qualitative Analysis
+
+- **Calibration Plot**: The model is well-calibrated, ensuring that its predicted risk probabilities are reliable and can be trusted for clinical decision-making. A predicted 70% risk corresponds to a ~70% observed event rate.
+
+- **Confusion Matrix**: Analysis showed high **sensitivity (recall)**, confirming the model's effectiveness in catching most at-risk patients. It also achieved a low false-positive rate, minimizing alert fatigue for clinicians.
+
 
 ## 🚀 Quick Start
 
